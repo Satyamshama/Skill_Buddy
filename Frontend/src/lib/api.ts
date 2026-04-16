@@ -1,6 +1,6 @@
 import { AuthUser, GuideHistoryRecord, WorkflowGuide } from "@/types/app";
 
-const API_BASE = "http://localhost:8000";
+const API_BASE = import.meta.env.VITE_API_BASE_URL || "http://localhost:8000";
 
 async function parseJsonOrThrow(response: Response) {
   const payload = await response.json().catch(() => ({}));
@@ -20,7 +20,7 @@ async function apiFetch(path: string, init: RequestInit = {}) {
   try {
     return await fetch(`${API_BASE}${path}`, { ...init, headers });
   } catch (error) {
-    throw new Error("Backend API is not reachable on http://localhost:8000. Please start the backend server.");
+    throw new Error(`Backend API is not reachable on ${API_BASE}. Please start the backend server.`);
   }
 }
 
