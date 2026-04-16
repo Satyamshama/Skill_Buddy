@@ -1,0 +1,57 @@
+{
+  "id": "electrical_switch_installation",
+  "name": "electrical_switch_installation",
+  "displayName": "Electrical Switch Installation",
+  "description": "A basic guide for safely preparing and fitting a standard wall switch assembly.",
+  "icon": "Wrench",
+  "category": "Electrical",
+  "steps": [
+    {
+      "id": "isolate_power",
+      "name": "isolate_power",
+      "label": "Isolate the power supply",
+      "description": "Switch off the circuit and verify that no live current is present.",
+      "instruction": "Turn off the main supply for the target line, lock it if possible, and confirm with a tester that the line is not live.",
+      "tools": [
+        "Voltage tester",
+        "Insulated gloves"
+      ],
+      "estimatedDuration": 120
+    },
+    {
+      "id": "prepare_box",
+      "name": "prepare_box",
+      "label": "Prepare the switch box",
+      "description": "Check the mounting box and arrange wiring safely.",
+      "instruction": "Inspect the box for damage, clear dust, align the wires neatly, and confirm enough slack is available for connection.",
+      "tools": [
+        "Screwdriver",
+        "Wire stripper"
+      ],
+      "estimatedDuration": 180
+    },
+    {
+      "id": "connect_switch",
+      "name": "connect_switch",
+      "label": "Connect the switch terminals",
+      "description": "Attach the correct wires to the correct points.",
+      "instruction": "Match each wire to the correct terminal as per the wiring plan, tighten screws firmly, and ensure no copper is exposed.",
+      "tools": [
+        "Screwdriver"
+      ],
+      "estimatedDuration": 240
+    },
+    {
+      "id": "mount_and_test",
+      "name": "mount_and_test",
+      "label": "Mount and test",
+      "description": "Secure the plate and verify correct operation.",
+      "instruction": "Fit the switch plate, restore power, test on-off function, and confirm there is no sparking, looseness, or unusual heat.",
+      "tools": [
+        "Screwdriver",
+        "Voltage tester"
+      ],
+      "estimatedDuration": 180
+    }
+  ]
+}

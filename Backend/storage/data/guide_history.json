@@ -1,0 +1,12 @@
+[
+  {
+    "id": "hist_ee191b0b9182",
+    "user_id": "GG8djvIZRwSmoKy6XhcTX4Ot3GK2",
+    "workflow_id": "electrical_switch_installation",
+    "workflow_name": "Electrical Switch Installation",
+    "completed_steps": 0,
+    "total_steps": 4,
+    "duration_seconds": 1,
+    "completed_at": "2026-04-16T18:13:20.553986+00:00"
+  }
+]

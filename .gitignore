@@ -1,0 +1,22 @@
+# IDEs
+.vscode/
+
+# Python / Backend
+__pycache__
+.venv/
+venv/
+*.py[cod]
+
+# Node.js / Frontend
+node_modules/
+dist/
+build/
+.next/
+.vercel
+.npm
+
+# Environment variables
+.env
+.env.*
+Backend/.env
+Backend/.env.*

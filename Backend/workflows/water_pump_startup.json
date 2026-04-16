@@ -1,0 +1,56 @@
+{
+  "id": "water_pump_startup",
+  "name": "water_pump_startup",
+  "displayName": "Water Pump Startup Routine",
+  "description": "A practical startup checklist for safely preparing and starting a standard water pump system.",
+  "icon": "Droplets",
+  "category": "Maintenance",
+  "steps": [
+    {
+      "id": "inspect_pump_area",
+      "name": "inspect_pump_area",
+      "label": "Inspect the pump area",
+      "description": "Check the surrounding area and machine condition before startup.",
+      "instruction": "Look for leaks, loose fittings, unusual noise sources, blocked vents, or unsafe objects around the pump and motor.",
+      "tools": [
+        "Inspection checklist",
+        "Flashlight"
+      ],
+      "estimatedDuration": 150
+    },
+    {
+      "id": "check_valves_and_supply",
+      "name": "check_valves_and_supply",
+      "label": "Check valves and water supply",
+      "description": "Make sure the flow path is ready.",
+      "instruction": "Confirm inlet and outlet valves are in the correct position and verify there is adequate water supply for priming and operation.",
+      "tools": [
+        "Valve key"
+      ],
+      "estimatedDuration": 150
+    },
+    {
+      "id": "start_motor",
+      "name": "start_motor",
+      "label": "Start the motor carefully",
+      "description": "Bring the system online while watching for abnormal behavior.",
+      "instruction": "Switch on the motor and observe vibration, sound, and pressure changes for the first few seconds without leaving the panel.",
+      "tools": [
+        "Control panel"
+      ],
+      "estimatedDuration": 90
+    },
+    {
+      "id": "monitor_output",
+      "name": "monitor_output",
+      "label": "Monitor flow and pressure",
+      "description": "Confirm stable running condition after startup.",
+      "instruction": "Verify that pressure and flow readings are stable, inspect for leakage, and record the startup status in the log if operation is normal.",
+      "tools": [
+        "Pressure gauge",
+        "Log sheet"
+      ],
+      "estimatedDuration": 180
+    }
+  ]
+}

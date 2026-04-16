@@ -1,0 +1,54 @@
+{
+  "id": "phone_usage",
+  "name": "phone_usage",
+  "displayName": "Mindful Phone Usage",
+  "description": "A guided routine for using your phone with intention instead of distraction.",
+  "icon": "Smartphone",
+  "category": "Digital Wellness",
+  "steps": [
+    {
+      "id": "pick_phone",
+      "name": "pick_phone",
+      "label": "Pick up your phone with intention",
+      "description": "Pause before unlocking and decide why you are reaching for your device.",
+      "instruction": "Take the phone in your hand and name the exact purpose before you continue, such as calling, checking a message, or opening one work app.",
+      "tools": [
+        "Smartphone"
+      ],
+      "estimatedDuration": 45
+    },
+    {
+      "id": "unlock_only_if_needed",
+      "name": "unlock_only_if_needed",
+      "label": "Unlock only if needed",
+      "description": "Avoid automatic scrolling or opening unrelated apps.",
+      "instruction": "Unlock the phone only when it is required for your chosen task and skip checking notifications that are unrelated to your purpose.",
+      "tools": [
+        "Smartphone"
+      ],
+      "estimatedDuration": 60
+    },
+    {
+      "id": "complete_primary_task",
+      "name": "complete_primary_task",
+      "label": "Complete the primary task first",
+      "description": "Do the needed action before anything else.",
+      "instruction": "Finish the one thing you picked the phone for, such as sending the message, making the call, or checking the required update, before opening anything else.",
+      "tools": [
+        "Smartphone"
+      ],
+      "estimatedDuration": 120
+    },
+    {
+      "id": "put_phone_away",
+      "name": "put_phone_away",
+      "label": "Put the phone away",
+      "description": "Return your attention to work or rest once the task is done.",
+      "instruction": "Lock the device and place it away from your immediate reach so your attention returns to the next real-world task.",
+      "tools": [
+        "Smartphone"
+      ],
+      "estimatedDuration": 30
+    }
+  ]
+}

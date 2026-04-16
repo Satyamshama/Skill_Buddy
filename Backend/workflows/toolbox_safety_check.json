@@ -1,0 +1,55 @@
+{
+  "id": "toolbox_safety_check",
+  "name": "toolbox_safety_check",
+  "displayName": "Toolbox Safety Check",
+  "description": "A short pre-shift inspection workflow to confirm tools and work area are safe before starting work.",
+  "icon": "ShieldCheck",
+  "category": "Safety",
+  "steps": [
+    {
+      "id": "inspect_tools",
+      "name": "inspect_tools",
+      "label": "Inspect all required tools",
+      "description": "Check for cracks, loose handles, damaged cables, or missing guards.",
+      "instruction": "Lay out the tools for the task and inspect each item for visible damage, wear, or missing safety parts before use.",
+      "tools": [
+        "Inspection checklist"
+      ],
+      "estimatedDuration": 180
+    },
+    {
+      "id": "verify_ppe",
+      "name": "verify_ppe",
+      "label": "Verify protective equipment",
+      "description": "Confirm PPE is available and in usable condition.",
+      "instruction": "Check gloves, helmet, eyewear, shoes, and any task-specific PPE for cleanliness, fit, and damage before entering the work area.",
+      "tools": [
+        "PPE kit"
+      ],
+      "estimatedDuration": 120
+    },
+    {
+      "id": "clear_workspace",
+      "name": "clear_workspace",
+      "label": "Clear and mark the workspace",
+      "description": "Prepare a clean and safe work zone.",
+      "instruction": "Remove tripping hazards, wipe spills, arrange materials safely, and place warning markers if others are nearby.",
+      "tools": [
+        "Cleaning cloth",
+        "Warning sign"
+      ],
+      "estimatedDuration": 180
+    },
+    {
+      "id": "confirm_readiness",
+      "name": "confirm_readiness",
+      "label": "Confirm readiness with supervisor or checklist",
+      "description": "Close the inspection and record that the station is safe.",
+      "instruction": "Review the checklist one final time, report any defect immediately, and only start work once the area is confirmed safe.",
+      "tools": [
+        "Checklist"
+      ],
+      "estimatedDuration": 90
+    }
+  ]
+}
